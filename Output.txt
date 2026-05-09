@@ -1,0 +1,18 @@
+============================================================
+REAL-TIME STREAMING ANOMALY DETECTION PIPELINE SUMMARY
+============================================================
+Total Events Processed: 2000
+Total Anomalies Detected: 155
+Anomaly Rate: 7.8%
+
+Events by Service:
+  Accounts: 684 events
+  Billing: 674 events
+  Payments: 642 events
+
+Anomaly Alerts Breakdown:
+  Anomaly model flagged the event: 155 alerts
+
+Data stored in: D:\Basics of python\Real-Time_Streaming_Anomaly&Operations_Pipeline\data\operations_events.db
+Logs available at: D:\Basics of python\Real-Time_Streaming_Anomaly&Operations_Pipeline\logs\pipeline.log
+============================================================
